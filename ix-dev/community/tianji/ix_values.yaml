@@ -1,7 +1,7 @@
 images:
   image:
     repository: ghcr.io/msgbyte/tianji
-    tag: "1.34.7@sha256:8ddbad46ec8aae3cd7feb41bc4b9a17c815913d16432a371b7b87fd5f474365a"
+    tag: "1.34.8@sha256:81c476d97f2fa9093c3f06b89c9fae8d53713dba2ae58cddd2e4e5bbd01413cf"
   container_utils_image:
     repository: ghcr.io/truenas/containers/container-utils
     tag: "1.1.2@sha256:6ddfdc314af9d18cfacb836ad266ef0ed91fecaa3686b20be72e464972860c08"

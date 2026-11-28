@@ -1,7 +1,7 @@
 images:
   image:
     repository: ghcr.io/daddelgreis74/switch-game-catalog
-    tag: "2.0.3@sha256:f64d37e492de5615e83859922276104922432cbb9f6de5ecb3c8ccb09472f780"
+    tag: "2.0.4@sha256:3577247a2be962d6bdb47d2e2f63b78732ab54196b137c0172ea3dbd2541f445"
   container_utils_image:
     repository: ghcr.io/truenas/containers/container-utils
     tag: "1.1.2@sha256:6ddfdc314af9d18cfacb836ad266ef0ed91fecaa3686b20be72e464972860c08"
